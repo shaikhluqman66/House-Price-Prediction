@@ -46,3 +46,10 @@ The trained Random Forest model is saved as:
 The model file is approximately 145 MB and is currently stored locally.
 
 It is not included in this GitHub repository because it exceeds GitHub's standard file upload limit.
+
+## Prediction Testing
+
+The saved Random Forest model was successfully loaded
+and tested on new input data.
+
+Example predicted house value: $211,145.
