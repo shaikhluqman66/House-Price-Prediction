@@ -32,20 +32,18 @@ California Housing Dataset from Scikit-learn.
 Random Forest Regressor achieved an R² Score of approximately 80.46% on the test dataset.
 
 ## Saved Model
+
+The trained Random Forest model is saved locally as:
+
 `house_price_model.pkl`
+
+The model file is approximately 145 MB and is not
+included in this GitHub repository because it exceeds
+GitHub's standard file upload limit.
 
 ## Conclusion
 Random Forest Regressor performed better than Linear Regression on the test dataset.
 
-## Trained Model
-
-The trained Random Forest model is saved as:
-
-- `house_price_model.pkl`
-
-The model file is approximately 145 MB and is currently stored locally.
-
-It is not included in this GitHub repository because it exceeds GitHub's standard file upload limit.
 
 ## Prediction Testing
 
