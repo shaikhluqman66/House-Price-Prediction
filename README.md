@@ -11,6 +11,7 @@ This project uses Machine Learning to predict house values using the California 
 - Seaborn
 - Scikit-learn
 - Jupyter Notebook
+- Plotly
 
 ## Dataset
 California Housing Dataset from Scikit-learn.
